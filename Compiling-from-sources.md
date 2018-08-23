@@ -1,3 +1,6 @@
+#### Basic prerequirements:
+- **Ubuntu** - `sudo apt-get install git cmake pkg-config`
+
 ## Compiling the MSA dependency (required for Xbox Live)
 #### Prerequirements
 - **Ubuntu** - `sudo apt-get install libssl-dev libcurl4-openssl-dev qtbase5-dev qtwebengine5-dev`
