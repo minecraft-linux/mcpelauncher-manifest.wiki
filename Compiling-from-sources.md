@@ -41,7 +41,7 @@ Please note that you may need to replace `cmake ..` with `cmake -DMSA_DAEMON_PAT
 There are two ways to now get started. The recommended one is to use the Metalauncher. The Metalauncher is an user interface for managing Minecraft versions and this launcher, much alike the Java edition launcher. A Google Play account with a purchased copy is required.
 If you have already obtained an **x86 apk** (a standard ARM one, **will not work!**), you can also use the extract utility.
 
-### Option 1) Metalauncher
+### Option 1) Metalauncher (recommended)
 
 Please visit https://github.com/minecraft-linux/mcpelauncher-ui-manifest/wiki/Compiling-from-sources for instructions
 
@@ -57,3 +57,12 @@ cd mcpelauncher-extract && mkdir -p build && cd build
 cmake ..
 make -j12
 ```
+
+#### Usage
+`mcpelauncher-extract <source .apk> <destination dir>`
+
+The client binary can use any directory as the game directory, but generally the preference is to use ~/.local/share/mcpelauncher/versions/1.2.3.4 as the directory for a given version, as this allows you to easily multiversion the game. This means, that if you have a file called `mcpe.apk` in the current working directory and it is of the 1.5.3.0 version of Minecraft and would simply like to extract it, you can do it as follows:
+
+`mkdir -p ~/.local/share/mcpelauncher/versions/ && mcpelauncher extract mcpe.apk ~/.local/share/mcpelauncher/versions/1.5.3.0`
+
+To start a given version of Minecraft you can then run the `mcpelauncher-client` with the `-dg` argument, eg. `~/.local/share/mcpelauncher/versions/1.5.3.0`
