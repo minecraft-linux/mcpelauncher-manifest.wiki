@@ -43,17 +43,7 @@ If you have already obtained an **x86 apk** (a standard ARM one, **will not work
 
 ### Option 1) Metalauncher
 
-#### Prerequirements
-- Ubuntu - `sudo apt-get install libssl-dev libcurl4-openssl-dev libuv1-dev libzip-dev libprotobuf-dev protobuf-compiler qtbase5-dev qtwebengine5-dev qtdeclarative5-dev qml-module-qtquick2 qml-module-qtquick-layouts qml-module-qtquick-controls qml-module-qtquick-controls2 qml-module-qtquick-window2 qml-module-qtquick-dialogs qml-module-qt-labs-settings qml-module-qt-labs-folderlistmodel`
-
-#### Build instructions
-```
-git clone --recursive https://github.com/minecraft-linux/mcpelauncher-ui-manifest.git mcpelauncher-ui
-cd mcpelauncher-ui && mkdir -p build && cd build
-cmake ..
-make -j12
-```
-If you haven't installed the launcher, please replace `cmake ..` with `cmake -DGAME_LAUNCHER_PATH=/absolute/path/to/mcpelauncher/build/dir/mcpelauncher-client ..` (if you ran the mcpelauncher-manifest stuff in /home/paul, then you'd have to use cmake -DGAME_LAUNCHER_PATH=/home/paul/mcpelauncher-manifest/build/mcpelauncher-client .. as the command)
+Please visit https://github.com/minecraft-linux/mcpelauncher-ui-manifest/wiki/Compiling-from-sources for instructions
 
 ### Option 2) Extract utility
 
