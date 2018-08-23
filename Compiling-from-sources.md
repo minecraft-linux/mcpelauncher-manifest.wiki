@@ -1,8 +1,8 @@
 ## Compiling the MSA dependency (required for Xbox Live)
-**Prerequirements:**
+#### Prerequirements
 - **Ubuntu** - `sudo apt-get install libssl-dev libcurl4-openssl-dev qtbase5-dev qtwebengine5-dev`
 
-**Build instructions:**
+#### Build instructions
 ```
 git clone --recursive https://github.com/minecraft-linux/msa-manifest.git msa
 cd msa && mkdir -p build && cd build
@@ -10,12 +10,22 @@ cmake -DENABLE_MSA_QT_UI=ON ..
 make -j12
 ```
 
+#### Installation
+You can now optionally install the MSA daemon system-wise. If you don't, you'll need to specify the path to MSA later (and the resulting binary will only work on your system).
+- **Generic instructions** - Run `sudo make install`. Note that this doesn't make use of your system package manager, and therefore if possible, it's generally not recommended if there are better alternatives available for your system.
+- **Ubuntu** - You can create a .deb file and install it using the following commands:
+  ```
+  cpack --config msa-daemon/CPackConfig.cmake
+  sudo apt install msa-daemon-0.1.1-Linux.tar.gz
+  cpack --config msa-ui-qt/CPackConfig.cmake
+  sudo apt install msa-ui-qt-0.1.1-Linux.deb
+  ```
 
 ## Compiling the launcher
-**Prerequirements:**
+#### Prerequirements
 - **Ubuntu** - you'll need to `sudo dpkg --add-architecture i386`, then install the required packages: `sudo apt-get install g++-multilib libpng-dev:i386 libx11-dev:i386 libxi-dev:i386 libcurl4-openssl-dev:i386 libudev-dev:i386 libevdev-dev:i386 libegl1-mesa-dev:i386`
 
-**Build instructions:**
+#### Build instructions
 ```
 git clone --recursive https://github.com/minecraft-linux/mcpelauncher-manifest.git mcpelauncher
 cd mcpelauncher && mkdir -p build && cd build
