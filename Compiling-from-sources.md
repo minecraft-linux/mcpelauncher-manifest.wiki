@@ -48,4 +48,4 @@ If you have already obtained an **x86 apk** (a standard ARM one, **will not work
 Please visit https://github.com/minecraft-linux/mcpelauncher-ui-manifest/wiki/Compiling-from-sources for instructions
 
 ### Option 2) Extract utility
-Please visit https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Extraction-utility for instructions
+Please visit https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Extract-utility for instructions
