@@ -1,1 +1,9 @@
-Welcome to the mcpelauncher-manifest wiki!
+Welcome to the Linux/Mac OS Minecraft launcher wiki!
+
+## Getting started
+
+We currently do not, but plan to, provide Debian/Ubuntu packages. We also plan to provide an AppImage in the near future.
+
+There are Arch AUR packages available: `mcpelauncher-msa-git mcpelauncher-msa-ui-qt-git` for Xbox Live support (you need to install both) and `mcpelauncher-linux-git` for the actual launcher. A work-in-progress PKGBUILD for the Metalauncher UI is available at https://gist.github.com/MCMrARM/283b60596eab27416da843df2ce5e91a
+
+If there are no packages available for your repository, **check out the [Source build guide](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Compiling-from-sources)**
