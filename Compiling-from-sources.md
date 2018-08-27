@@ -19,9 +19,9 @@ You can now optionally install the MSA daemon system-wise. If you don't, you'll 
 - **Ubuntu** - You can create a .deb file and install it using the following commands:
   ```
   cpack --config msa-daemon/CPackConfig.cmake
-  sudo apt install msa-daemon-0.1.1-Linux.tar.gz
+  sudo dpkg -i  ./msa-daemon-0.1.1-Linux.deb && sudo apt-get install -f
   cpack --config msa-ui-qt/CPackConfig.cmake
-  sudo apt install msa-ui-qt-0.1.1-Linux.deb
+  sudo dpkg -i  ./msa-ui-qt-0.1.1-Linux.deb && sudo apt-get install -f
   ```
 
 **Important Note:** Before continuing to the next step, make sure to go to the parent directory with `cd ../..` (make sure to return from the build directory and then from the msa directory). This generally applies to the following steps as well.
