@@ -4,7 +4,7 @@
 ## Compiling the MSA dependency (required for Xbox Live)
 #### Prerequirements
 - **Ubuntu** - `sudo apt-get install libssl-dev libcurl4-openssl-dev qtbase5-dev qtwebengine5-dev`
-- **macOS** - `brew install qt`
+- **macOS** - `brew install cmake qt`
 
 #### Build instructions
 ```
@@ -31,6 +31,7 @@ You can now optionally install the MSA daemon system-wise. If you don't, you'll 
 ## Compiling the launcher
 #### Prerequirements
 - **Ubuntu** - you'll need to `sudo dpkg --add-architecture i386`, then install the required packages: `sudo apt-get install g++-multilib libpng-dev:i386 libx11-dev:i386 libxi-dev:i386 libcurl4-openssl-dev:i386 libudev-dev:i386 libevdev-dev:i386 libegl1-mesa-dev:i386 libasound2:i386`
+- **macOS** - `brew install cmake libpng`
 
 #### Build instructions
 ```
