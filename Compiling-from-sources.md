@@ -4,6 +4,7 @@
 ## Compiling the MSA dependency (required for Xbox Live)
 #### Prerequirements
 - **Ubuntu** - `sudo apt-get install libssl-dev libcurl4-openssl-dev qtbase5-dev qtwebengine5-dev`
+- **macOS** - `brew install qt`
 
 #### Build instructions
 ```
@@ -12,6 +13,7 @@ cd msa && mkdir -p build && cd build
 cmake -DENABLE_MSA_QT_UI=ON ..
 make -j12
 ```
+**macOS:** replace the `cmake` line with `cmake -DCMAKE_PREFIX_PATH=$(brew --prefix qt) -DENABLE_MSA_QT_UI=ON ..`
 
 #### Installation
 You can now optionally install the MSA daemon system-wise. If you don't, you'll need to specify the path to MSA later (and the resulting binary will only work on your system).
