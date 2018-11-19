@@ -4,7 +4,7 @@
 ## Compiling the MSA dependency (required for Xbox Live)
 #### Prerequirements
 - **Ubuntu 18.04+** - `sudo apt-get install libssl-dev libcurl4-openssl-dev qtbase5-dev qtwebengine5-dev`
-- **Ubuntu 16.04** - You must add a Qt 5.9+ repository first (`add-apt-repository -y ppa:beineri/opt-qt596-xenial && apt-get update`) from which you should install `apt-get install qt59base qt59webengine`; also install `apt-get install libssl-dev libcurl4-openssl-dev`
+- **Ubuntu 16.04** - You must add a Qt 5.9+ repository first (`add-apt-repository ppa:beineri/opt-qt596-xenial && apt-get update`) from which you should install `apt-get install qt59base qt59webengine`; also install `apt-get install libssl-dev libcurl4-openssl-dev`
 - **macOS** - `brew install cmake qt`
 
 #### Build instructions
