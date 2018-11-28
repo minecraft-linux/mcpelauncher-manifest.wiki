@@ -10,7 +10,7 @@ wget -O - https://mcpelauncher.mrarm.io/apt/conf/public.gpg.key | sudo apt-key a
 sudo add-apt-repository 'deb http://mcpelauncher.mrarm.io/apt/ubuntu/ bionic main'
 sudo apt-get install msa-daemon msa-ui-qt mcpelauncher-client mcpelauncher-ui-qt
 ```
-You will need to install 32 bit graphics drivers - for integrated graphics and most AMD GPUs `libegl1-mesa` will work.
+You will need to install 32 bit graphics drivers - for integrated graphics and most AMD GPUs `libegl1-mesa:i386` will work.
 **An experimental Ubuntu 16.04 apt repository is available:**
 ```
 sudo add-apt-repository -y ppa:beineri/opt-qt596-xenial
@@ -19,7 +19,7 @@ sudo add-apt-repository 'deb http://mcpelauncher.mrarm.io/apt/ubuntu/ xenial mai
 sudo apt-get install msa-daemon msa-ui-qt mcpelauncher-client mcpelauncher-ui-qt
 # To launch do: . /opt/qt59/bin/qt59-env.sh && mcpelauncher-ui-qt
 ```
-You will need to install 32 bit graphics drivers - for integrated graphics and most AMD GPUs `libegl1-mesa` will work.
+You will need to install 32 bit graphics drivers - for integrated graphics and most AMD GPUs `libegl1-mesa:i386` will work.
 
 There are **Arch AUR packages** available: `mcpelauncher-msa-git mcpelauncher-msa-ui-qt-git` for Xbox Live support (you need to install both) and `mcpelauncher-linux-git` for the actual launcher. A work-in-progress PKGBUILD for the Metalauncher UI is available at https://gist.github.com/MCMrARM/283b60596eab27416da843df2ce5e91a
 
