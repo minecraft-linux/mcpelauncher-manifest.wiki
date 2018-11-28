@@ -11,6 +11,7 @@ sudo add-apt-repository 'deb http://mcpelauncher.mrarm.io/apt/ubuntu/ bionic mai
 sudo apt-get install msa-daemon msa-ui-qt mcpelauncher-client mcpelauncher-ui-qt
 ```
 You will need to install 32 bit graphics drivers - for integrated graphics and most AMD GPUs `libegl1-mesa:i386 libegl1-mesa-drivers:i386` will work.
+
 **An experimental Ubuntu 16.04 apt repository is available:**
 ```
 sudo add-apt-repository -y ppa:beineri/opt-qt596-xenial
