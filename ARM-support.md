@@ -1,0 +1,20 @@
+This launcher has experimental ARM hard-float ABI support.
+
+You'll need to install Python in addition to the standard dependencies.
+
+Before building do the following:
+```
+cd mcpelauncher-linux-bin
+git checkout armhf
+cd ..
+cd minecraft-symbols/tools
+python3 process_headers.py --armhf
+cd ..
+```
+Then compile from sources normally:
+```
+mkdir -p build && cd build
+cmake ..
+make -j8
+```
+You may need to use the `--disable-fmod` option currently.
