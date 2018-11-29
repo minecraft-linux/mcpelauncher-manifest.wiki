@@ -17,4 +17,5 @@ mkdir -p build && cd build
 cmake ..
 make -j8
 ```
+You'll probably want to do `export OPENSSL_armcap=7` before running the launcher.
 You may need to use the `--disable-fmod` option currently.
