@@ -2,7 +2,7 @@ Welcome to the Linux/Mac OS Minecraft launcher wiki!
 
 ## Getting started
 
-We currently do not, but plan to, provide Debian/Ubuntu packages. We also plan to provide an AppImage in the near future.
+We plan to provide an AppImage in the near future.
 
 **An experimental Ubuntu 18.04+ apt repository is available:**
 ```
