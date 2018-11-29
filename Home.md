@@ -4,7 +4,11 @@ Welcome to the Linux/Mac OS Minecraft launcher wiki!
 
 We plan to provide an AppImage in the near future.
 
-**An experimental Ubuntu 18.04+ apt repository is available:**
+### MacOS
+
+A prebuilt **macOS binary** is [available here](https://mrarm.io/r/mcpelauncher-osx).
+
+### Ubuntu 18.04+ apt repository
 ```
 wget -O - https://mcpelauncher.mrarm.io/apt/conf/public.gpg.key | sudo apt-key add -
 sudo add-apt-repository 'deb http://mcpelauncher.mrarm.io/apt/ubuntu/ bionic main'
@@ -14,7 +18,7 @@ You will need to install 32 bit graphics drivers - for integrated graphics and m
 
 You will also need to install [a sound backend](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Troubleshooting#no-audio)
 
-**An experimental Ubuntu 16.04 apt repository is available:**
+### Ubuntu 16.04 apt repository
 ```
 sudo add-apt-repository -y ppa:beineri/opt-qt596-xenial
 wget -O - https://mcpelauncher.mrarm.io/apt/conf/public.gpg.key | sudo apt-key add -
@@ -26,9 +30,11 @@ You will need to install 32 bit graphics drivers - for integrated graphics and m
 
 You will also need to install [a sound backend](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Troubleshooting#no-audio)
 
+### Arch
+
 There are **Arch AUR packages** available: `mcpelauncher-msa-git mcpelauncher-msa-ui-qt-git` for Xbox Live support (you need to install both) and `mcpelauncher-linux-git` for the actual launcher. A work-in-progress PKGBUILD for the Metalauncher UI is available at https://gist.github.com/MCMrARM/283b60596eab27416da843df2ce5e91a
 
-A prebuilt **macOS binary** is [available here](https://mrarm.io/r/mcpelauncher-osx).
+### Source build
 
 If there are no packages available for your repository, **check out the [Source build guide](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Compiling-from-sources)**
 
