@@ -9,8 +9,8 @@
 
 #### Build instructions
 ```
-git clone --recursive https://github.com/minecraft-linux/msa-manifest.git msa
-cd msa && mkdir -p build && cd build
+git clone --recursive https://github.com/minecraft-linux/msa-manifest.git msa && cd msa
+mkdir -p build && cd build
 cmake -DENABLE_MSA_QT_UI=ON ..
 make -j12
 ```
@@ -36,12 +36,16 @@ You can now optionally install the MSA daemon system-wise. If you don't, you'll 
 
 #### Build instructions
 ```
-git clone --recursive https://github.com/minecraft-linux/mcpelauncher-manifest.git mcpelauncher
-cd mcpelauncher && mkdir -p build && cd build
+git clone --recursive https://github.com/minecraft-linux/mcpelauncher-manifest.git mcpelauncher && cd mcpelauncher
+mkdir -p build && cd build
 cmake ..
 make -j12
 ```
 **Important note:** Please note that you may need to replace `cmake ..` with `cmake -DMSA_DAEMON_PATH=/absolute/path/to/daemon/build/dir/msa-daemon ..` if you didn't install the MSA daemon (e.g. if you ran the previous command in /home/paul/, you'd have to use /home/paul/msa/build/msa-daemon as the path). Note the .. is preceded by a space and is not part of the path to the daemon.
+
+## Updating the launcher
+
+To update one of the components listed above (so, `msa`, `mcpelauncher` or `mcpelauncher-ui`), `cd` to it's directory and run: `git pull && git submodule update`. Then follow the same compile instructions as above, but skip the `git clone` line. You'll still need to follow the install steps again afterwards.
 
 ## Setting it up
 
