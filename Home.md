@@ -17,6 +17,8 @@ sudo apt-get install msa-daemon msa-ui-qt mcpelauncher-client mcpelauncher-ui-qt
 ```
 You will need to install 32 bit graphics drivers - for integrated graphics and most AMD GPUs `libegl1-mesa:i386 libegl1-mesa-drivers:i386` will work.
 
+If you want to compile from sources on Ubuntu 18.04+ [go here](https://github.com/minecraft-linux/linux-packaging-scripts/wiki#ubuntu-1804)
+
 ### Ubuntu 16.04 apt repository
 ```
 sudo add-apt-repository -y ppa:beineri/opt-qt596-xenial
@@ -26,6 +28,8 @@ sudo apt-get install msa-daemon msa-ui-qt mcpelauncher-client mcpelauncher-ui-qt
 # To launch do: . /opt/qt59/bin/qt59-env.sh && mcpelauncher-ui-qt
 ```
 You will need to install 32 bit graphics drivers - for integrated graphics and most AMD GPUs `libegl1-mesa:i386 libegl1-mesa-drivers:i386` will work.
+
+If you want to compile from sources on Ubuntu 16.04 [go here](https://github.com/minecraft-linux/linux-packaging-scripts/wiki#ubuntu-1604)
 
 ### Arch
 
