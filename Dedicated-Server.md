@@ -2,6 +2,8 @@
 
 The dedicated server is configurable using a server.properties file with a syntax similar to the one used in the desktop Minecraft (`key=value`).
 
+If you want to use a specific Minecraft version you'll need to start the mcpelauncher-server with the `-dg` argument, pointing to the directory in which Minecraft was extracted using [the extract utility](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Extract-utility), or if using the Qt launcher, use `-dg ~/.local/share/mcpelauncher/versions/1.2.3.4` (replace 1.2.3.4 with the version you want to use).
+
 The server automatically saves a default `server.properties` file the first time it is started in the data directory (which is `~/.local/share/mcpelauncher/` by default; it can be overridden using the `-dd` command line option).
 
 ## Supported properties
