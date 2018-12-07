@@ -1,3 +1,12 @@
+**Contributing to this section is welcome and appreciated.** If you have ran into an issue with the launcher and managed to fix it, please put it here (and if you are unsure if it's the best place, please first contact me on [the project's Discord](https://discord.gg/TaUNBXr) before)
+
+## Graphics performance issues (software rendering)
+If the game is running badly, it might be using software rendering (identified by the `llvmpipe` string in the renderer). If you have been redirected here by a link in the launcher this is the case.
+
+You should make sure to install the proper 32-bit graphic drivers for your hardware.
+- For integrated graphics and most AMD GPUs (and maybe Nvidia on nouveau) - `sudo apt-get install libegl1-mesa:i386 libegl1-mesa-drivers:i386`
+- You may need to reinstall the proprietary drivers if you had installed them manually before.
+
 ## No audio
 - **Ubuntu:** Make sure `libasound2:i386` is installed. If it is, you may need to install `libpulse0:i386`.
 - **Other distros:** Make sure to install alsa (asound) and/or pulseaudio depending on your system configuration.
