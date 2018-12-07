@@ -7,6 +7,10 @@ You should make sure to install the proper 32-bit graphic drivers for your hardw
 - For integrated graphics and most AMD GPUs (and maybe Nvidia on nouveau) - `sudo apt-get install libegl1-mesa:i386 libegl1-mesa-drivers:i386`
 - You may need to reinstall the proprietary drivers if you had installed them manually before.
 
+## MSA daemon could not be found
+Make sure you have properly installed the following packages: `msa-daemon msa-ui-qt`
+If compiling from sources, make sure to install the MSA component.
+
 ## No audio
 - **Ubuntu:** Make sure `libasound2:i386` is installed. If it is, you may need to install `libpulse0:i386`.
 - **Other distros:** Make sure to install alsa (asound) and/or pulseaudio depending on your system configuration.
