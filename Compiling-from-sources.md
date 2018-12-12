@@ -57,3 +57,17 @@ Please visit https://github.com/minecraft-linux/mcpelauncher-ui-manifest/wiki/Co
 
 ### Option 2) Extract utility
 Please visit https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Extract-utility for instructions
+
+## Uninstalling
+If you installed using `make install` in order to uninstall do the following **as root** (escalate using `sudo su`):
+```
+rm /usr/local/bin/msa-daemon
+rm /usr/local/bin/msa-ui-qt
+rm /usr/local/bin/msa-ui-gtk
+rm /usr/local/bin/mcpelauncher
+rm -r /usr/local/share/mcpelauncher
+rm /usr/local/bin/mcpelauncher-ui-qt
+rm /usr/local/share/applications/mcpelauncher-ui-qt.desktop
+rm /usr/local/share/pixmaps/mcpelauncher-ui-qt.png
+```
+Some of the commands may return errors - that's fine as some modules simply could have been not installed.
