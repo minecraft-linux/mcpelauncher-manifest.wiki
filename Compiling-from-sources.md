@@ -64,7 +64,7 @@ If you installed using `make install` in order to uninstall do the following **a
 rm /usr/local/bin/msa-daemon
 rm /usr/local/bin/msa-ui-qt
 rm /usr/local/bin/msa-ui-gtk
-rm /usr/local/bin/mcpelauncher
+rm /usr/local/bin/mcpelauncher-client
 rm -r /usr/local/share/mcpelauncher
 rm /usr/local/bin/mcpelauncher-ui-qt
 rm /usr/local/share/applications/mcpelauncher-ui-qt.desktop
