@@ -7,6 +7,7 @@
 - [Graphics performance issues (software rendering)](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Troubleshooting#graphics-performance-issues-software-rendering)
 - [MSA daemon could not be found](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Troubleshooting#msa-daemon-could-not-be-found)
 - [No audio in the game launcher](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Troubleshooting#no-audio)
+- [1.8 does not work and crashes with `failed to locate madvise`](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Troubleshooting/_edit#18-does-not-work-and-crashes-with-failed-to-locate-madvise)
 
 ## Graphics performance issues (software rendering)
 If the game is running badly, it might be using software rendering (identified by the `llvmpipe` string in the renderer). If you have been redirected here by a link in the launcher this is the case.
@@ -22,3 +23,6 @@ If compiling from sources, make sure to install the MSA component.
 ## No audio
 - **Ubuntu:** Make sure `libasound2:i386` is installed. If it is, you may need to install `libpulse0:i386`.
 - **Other distros:** Make sure to install alsa (asound) and/or pulseaudio depending on your system configuration.
+
+## 1.8 does not work and crashes with `failed to locate madvise`
+Make sure to update the launcher. If you have switched from using a source build to a binary one, [make sure to uninstall the source one first](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Compiling-from-sources#uninstalling).
