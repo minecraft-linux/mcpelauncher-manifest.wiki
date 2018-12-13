@@ -33,7 +33,7 @@ If you want to compile from sources on Ubuntu 16.04 [go here](https://github.com
 
 ### Arch
 
-There are **Arch AUR packages** available: `mcpelauncher-msa-git mcpelauncher-msa-ui-qt-git` for Xbox Live support (you need to install both) and `mcpelauncher-linux-git` for the actual launcher. A work-in-progress PKGBUILD for the Metalauncher UI is available at https://gist.github.com/MCMrARM/283b60596eab27416da843df2ce5e91a
+There are **Arch AUR packages** available: `mcpelauncher-msa-git mcpelauncher-msa-ui-qt-git` for Xbox Live support (you need to install both), `mcpelauncher-linux-git` for the actual launcher and `mcpelauncher-ui-git` for the metalauncher (recommended). So, summing it up you should install: `mcpelauncher-msa-git mcpelauncher-msa-ui-qt-git mcpelauncher-linux-git mcpelauncher-ui-git`
 
 ### Source build
 
