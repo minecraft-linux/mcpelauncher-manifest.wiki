@@ -7,6 +7,7 @@
 - [Graphics performance issues (software rendering)](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Troubleshooting#graphics-performance-issues-software-rendering)
 - [MSA daemon could not be found](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Troubleshooting#msa-daemon-could-not-be-found)
 - [No audio in the game launcher](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Troubleshooting#no-audio)
+- [Updating the launcher](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Troubleshooting#updating-the-launcher)
 - [1.8 does not work and crashes with `failed to locate madvise`](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Troubleshooting#18-does-not-work-and-crashes-with-failed-to-locate-madvise)
 - [Obtaining the game log](https://github.com/minecraft-linux/mcpelauncher-ui-manifest/wiki/Troubleshooting#obtaining-the-game-log)
 
@@ -25,5 +26,10 @@ If compiling from sources, make sure to install the MSA component.
 - **Ubuntu:** Make sure `libasound2:i386` is installed. If it is, you may need to install `libpulse0:i386`.
 - **Other distros:** Make sure to install alsa (asound) and/or pulseaudio depending on your system configuration.
 
+## Updating the launcher
+Depending on your system the process may vary:
+- Ubuntu prebuilt packages - `sudo apt-get update && sudo apt-get upgrade`
+- Mac OS - Redownload the package
+
 ## 1.8 does not work and crashes with `failed to locate madvise`
-Make sure to update the launcher. If you have switched from using a source build to a binary one, [make sure to uninstall the source one first](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Compiling-from-sources#uninstalling).
+Make sure to [update the launcher](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Troubleshooting#updating-the-launcher). If you have switched from using a source build to a binary one, [make sure to uninstall the source one first](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Compiling-from-sources#uninstalling).
