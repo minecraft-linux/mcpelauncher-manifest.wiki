@@ -41,6 +41,8 @@ So, summing it up you should install: `mcpelauncher-msa-git mcpelauncher-msa-ui-
 
 If there are no packages available for your repository, **check out the [Source build guide](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Compiling-from-sources)**
 
+You can also use the [linux build script](https://github.com/minecraft-linux/linux-packaging-scripts/wiki).
+
 ## Getting help
 
 We have a Discord chatroom, which you can join using the following link: https://discord.gg/TaUNBXr
