@@ -1,5 +1,6 @@
 #### Basic prerequirements:
 - **Ubuntu** - `sudo apt-get install git cmake pkg-config`
+- **macOS** - `brew install cmake`
 
 ## Compiling the launcher
 #### Prerequirements
