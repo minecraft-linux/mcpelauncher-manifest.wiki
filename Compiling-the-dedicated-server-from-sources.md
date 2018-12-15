@@ -13,3 +13,5 @@ mkdir -p build && cd build
 cmake -DBUILD_CLIENT=OFF ..
 make -j12
 ```
+
+You can update the sources using `git pull && git submodule update`
