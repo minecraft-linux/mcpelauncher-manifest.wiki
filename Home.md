@@ -15,7 +15,7 @@ wget -O - https://mcpelauncher.mrarm.io/apt/conf/public.gpg.key | sudo apt-key a
 sudo add-apt-repository 'deb http://mcpelauncher.mrarm.io/apt/ubuntu/ bionic main'
 sudo apt-get install msa-daemon msa-ui-qt mcpelauncher-client mcpelauncher-ui-qt
 ```
-You will need to install 32 bit graphics drivers - for integrated graphics and most AMD GPUs `libegl1-mesa:i386 libegl1-mesa-drivers:i386` will work.
+If you are on a 64 bit device, you must run `sudo dpkg --add-architecture i386` to enable 32 bit support.You will need to install 32 bit graphics drivers - for integrated graphics and most AMD GPUs `libegl1-mesa:i386 libegl1-mesa-drivers:i386` will work.
 
 If you want to compile from sources on Ubuntu 18.04+ [go here](https://github.com/minecraft-linux/linux-packaging-scripts/wiki#ubuntu-1804)
 
