@@ -15,7 +15,7 @@ wget -O - https://mcpelauncher.mrarm.io/apt/conf/public.gpg.key | sudo apt-key a
 sudo add-apt-repository 'deb http://mcpelauncher.mrarm.io/apt/ubuntu/ bionic main'
 sudo apt-get install msa-daemon msa-ui-qt mcpelauncher-client mcpelauncher-ui-qt
 ```
-You will need to install 32 bit graphics drivers - for integrated graphics and most AMD GPUs `libegl1-mesa:i386 libegl1-mesa-drivers:i386` will work. Make sure that if you are on a 64 bit device, before you install these packages, you must run `sudo dpkg --add-architecture i386` to enable i386 support.
+You will need to install 32 bit graphics drivers - for integrated graphics and most AMD GPUs `libegl1-mesa:i386 libegl1-mesa-drivers:i386` will work.
 
 If you want to compile from sources on Ubuntu 18.04+ [go here](https://github.com/minecraft-linux/linux-packaging-scripts/wiki#ubuntu-1804)
 
@@ -27,7 +27,7 @@ sudo add-apt-repository 'deb http://mcpelauncher.mrarm.io/apt/ubuntu/ xenial mai
 sudo apt-get install msa-daemon msa-ui-qt mcpelauncher-client mcpelauncher-ui-qt
 # To launch do: . /opt/qt59/bin/qt59-env.sh && mcpelauncher-ui-qt
 ```
-You will need to install 32 bit graphics drivers - for integrated graphics and most AMD GPUs `libegl1-mesa:i386 libegl1-mesa-drivers:i386` will work.
+If you are on a 64 bit device, you must run `sudo dpkg --add-architecture i386` to enable 32 bit support. You will need to install 32 bit graphics drivers - for integrated graphics and most AMD GPUs `libegl1-mesa:i386 libegl1-mesa-drivers:i386` will work.
 
 If you want to compile from sources on Ubuntu 16.04 [go here](https://github.com/minecraft-linux/linux-packaging-scripts/wiki#ubuntu-1604)
 
