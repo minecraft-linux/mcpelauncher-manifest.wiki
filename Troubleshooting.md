@@ -10,6 +10,7 @@
 - [Updating the launcher](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Troubleshooting#updating-the-launcher)
 - [1.8 does not work and crashes with `failed to locate madvise`](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Troubleshooting#18-does-not-work-and-crashes-with-failed-to-locate-madvise)
 - [Obtaining the game log](https://github.com/minecraft-linux/mcpelauncher-ui-manifest/wiki/Troubleshooting#obtaining-the-game-log)
+- [File picking doesn't work or crashes](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Troubleshooting#file-picking-doesnt-work-or-crashes)
 
 ## Graphics performance issues (software rendering)
 If the game is running badly, it might be using software rendering (identified by the `llvmpipe` string in the renderer). If you have been redirected here by a link in the launcher this is the case.
@@ -33,3 +34,7 @@ Depending on your system the process may vary:
 
 ## 1.8 does not work and crashes with `failed to locate madvise`
 Make sure to [update the launcher](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Troubleshooting#updating-the-launcher). If you have switched from using a source build to a binary one, [make sure to uninstall the source one first](https://github.com/minecraft-linux/mcpelauncher-manifest/wiki/Compiling-from-sources#uninstalling).
+
+## File picking doesn't work or crashes
+You need to install the `zenity` utility:
+- Ubuntu - `sudo apt-get install zenity`
