@@ -1,3 +1,6 @@
+# This page has been moved to https://mcpelauncher.readthedocs.io/en/latest/source_build/index.html
+
+
 #### Basic prerequirements:
 - **Ubuntu** - `sudo apt-get install git cmake pkg-config`
 
